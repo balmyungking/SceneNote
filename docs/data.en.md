@@ -16,7 +16,9 @@ Hide notifications, client names, passwords and meeting links. If you prefer to 
 
 ## Before sharing
 
-1. Check every PDF page, including any category notes at the end.
+**Sharing policy:** Typed page and category notes are meant to stay in the app. Older builds may include them in PDFs or ZIPs. Before sharing, open every page of the PDF and inspect the files inside the ZIP.
+
+1. Check every PDF page for anything beyond the scenes and handwriting you intended to share.
 2. PNG and JPG files show ink and anything already visible in the picture.
-3. Unpack the ZIP and review each file, including plain text and PDF copies. A PDF copy can reveal something you covered with ink.
+3. If the ZIP contains an original PDF copy, it can reveal something you covered with ink. Check each file before sending.
 4. Keep real material out of public issues. See [How to report a problem](../CONTRIBUTING.md).

@@ -24,6 +24,8 @@ Open your category in **나의 탐구** and underline the oven temperature in a 
 
 ## 4. Export just the pages you want
 
-Use **Select (선택)** to pick one page, export a PDF, then open the file to check its length and notes. An empty selection can export the whole category. Even a single page can include the category note. Use PNG or JPG for the image and ink alone.
+Use **Select (선택)** to choose the pages you want, then export a PDF. An empty selection can export the whole category. To share one scene as an image, use PNG or JPG.
+
+**Sharing policy:** Typed page and category notes are meant to stay in the app. Older builds may include them in PDFs or ZIPs. Before sharing, open every page of the PDF and inspect the files inside the ZIP.
 
 [Data and sharing](data.en.md) · [Reporting issues](../CONTRIBUTING.md)
